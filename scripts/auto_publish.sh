@@ -5,8 +5,9 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT_DIR"
 
-echo "[1/4] 正在抓取并更新最新代理商数据..."
+echo "[1/4] 正在抓取并更新最新代理商数据与外联清单..."
 npm run fetch-data
+node scripts/generate_outreach.mjs
 
 echo "[2/4] 正在静态构建 Next.js 站点 (GitHub Pages 模式)..."
 GITHUB_PAGES=true REPO_NAME=gtm-agency-directory npm run build
