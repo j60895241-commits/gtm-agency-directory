@@ -10,10 +10,10 @@ export const SITE_CONFIG = {
     'The independent directory comparing verified Clay GTM engineers, n8n workflow studios, AI Voice Agent builders, and GEO/AEO search agencies—with transparent retainers, stack badges, and real case studies.',
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://j60895241-commits.github.io/gtm-agency-directory',
   contactEmail: 'hello@stackrank.directory',
-  // 替换为你自己的 Lemon Squeezy / Stripe Checkout 链接即可自动收款
+  // PayPal.Me 自动金额收款链接（客户点击即带入对应美元金额）
   checkoutUrls: {
-    featuredMonthly: 'https://checkout.lemonsqueezy.com/buy/your-featured-plan',
-    spotlightMonthly: 'https://checkout.lemonsqueezy.com/buy/your-spotlight-plan',
+    featuredMonthly: 'https://www.paypal.me/blingchili/199USD',
+    spotlightMonthly: 'https://www.paypal.me/blingchili/499USD',
     freeSubmitForm: 'https://github.com/j60895241-commits/gtm-agency-directory/issues/new?title=Submit+Agency+Listing&body=Agency+Name:%0AWebsite:%0APrimary+Stacks+(Clay/n8n/GEO/Voice+AI):%0ALocation:%0AMinimum+Monthly+Retainer:',
   },
 };

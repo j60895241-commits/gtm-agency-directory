@@ -66,6 +66,9 @@ export default function SubmitPage() {
           If one closed Clay, n8n, or GEO retainer brings you $5,000+/month, a featured placement
           pays for itself 25x over on a single lead.
         </p>
+        <p className="mt-2 text-xs text-slate-500">
+          When checking out via PayPal, include your agency name &amp; website URL in the payment note for 24-hour activation.
+        </p>
       </div>
 
       <div className="mt-12 grid gap-6 md:grid-cols-3">
