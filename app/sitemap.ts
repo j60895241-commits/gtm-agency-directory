@@ -11,7 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     { url: `${baseUrl}/`, lastModified: now, changeFrequency: 'daily', priority: 1 },
-    { url: `${baseUrl}/geo-audit/`, lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${baseUrl}/submit/`, lastModified: now, changeFrequency: 'weekly', priority: 0.7 },
     ...STACK_CATALOG.map((s) => ({
       url: `${baseUrl}/stack/${s.slug}/`,

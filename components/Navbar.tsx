@@ -26,12 +26,6 @@ export function Navbar() {
               {stack.shortName}
             </Link>
           ))}
-          <Link
-            href="/geo-audit/"
-            className="font-semibold text-emerald-700 transition-colors hover:text-emerald-900"
-          >
-            GEO Audit ($49)
-          </Link>
         </nav>
 
         <div className="flex items-center gap-3">
