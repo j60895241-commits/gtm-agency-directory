@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://j60895241-commits.github.io/gtm-agency-directory/sitemap.xml

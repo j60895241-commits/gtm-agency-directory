@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fagencies\u002F[slug]","\u002Fstack\u002F[stack]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
